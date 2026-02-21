@@ -1,3 +1,7 @@
+###################################################################################
+ ########### IMPRIME PEDINDO O NUMERO DE LETRAS E GUARDA ESSE VALOR################
+##################################################################################
+	
 	.data
 ms:		.asciiz " "
 tamanho:	.asciiz "Insira o numero de letras da palavra: "
